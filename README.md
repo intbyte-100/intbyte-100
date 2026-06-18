@@ -1,5 +1,4 @@
 
-<h1 align="center">Hi 👋, I'm intbyte</h1>
 # 💫 About Me:
 🔭 I’m currently working on SofKit — a declarative GUI framework in Rust built on top of GTK.<br><br>🌱 I’m currently learning backend development in Rust and exploring the Rust ecosystem for building high-performance services.<br><br>💻 I’m a Rust developer interested in systems programming, backend systems, and UI architecture.
 
